@@ -5,12 +5,31 @@ using System.Text;
 
 namespace Assiment5
 {
+    public enum Genre { Fiction, NonFiction, Science }
+
+
+
+
+
+
+
+
+
+
+
     public class Book
     {
+
+        public Genre Genre1 { get; set; }
+
+
+
         private string password = "secret";
         internal int copiesInStock = 5;
 
         public string Title;
+
+        
 
     }
 }

@@ -14,15 +14,20 @@
             #endregion
             #region Question 2
             //2-Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? Why?
-           // Console.WriteLine(book.copiesInStock);
+            // Console.WriteLine(book.copiesInStock);
             // yes because internal i can use it in the same claas and anouther class in project
 
 
             #endregion
             #region Question3
             //3-Add a public string Title; field to Book. Set it and print it from Main.
-            book.Title = "Test";
-            Console.WriteLine(book.Title);
+            //book.Title = "Test";
+            //Console.WriteLine(book.Title);
+            #endregion
+            #region Question4
+            //4-Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book, assign it Genre.Science, and print it.
+            book.Genre1 = Genre.Science;
+            Console.WriteLine(book.Genre1);
             #endregion
 
         }
