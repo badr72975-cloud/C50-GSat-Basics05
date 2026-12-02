@@ -4,7 +4,22 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            #region Question1
+            //1-Add a private string password = "secret"; field to a Book class. Try to print it from Main (outside the class). What happens, and why?
+            Book book = new Book();
+
+            //Console.WriteLine(book.password);
+            // compiler error because password is private and i can use it at the same class it is created it
+
+            #endregion
+            #region Question 2
+            //2-Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? Why?
+            Console.WriteLine(book.copiesInStock);
+            // no because internal i can use it in the same claas and anouther class in project
+
+
+            #endregion
+
         }
     }
 }

@@ -1,0 +1,14 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Drawing;
+using System.Text;
+
+namespace Assiment5
+{
+    public class Book
+    {
+        private string password = "secret";
+        internal int copiesInStock = 5;
+
+    }
+}
