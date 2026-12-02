@@ -5,7 +5,7 @@ using System.Text;
 
 namespace Assiment5
 {
-    public enum Genre { Fiction, NonFiction, Science }
+    public enum Genre { Fiction=1, NonFiction, Science }
 
 
 
